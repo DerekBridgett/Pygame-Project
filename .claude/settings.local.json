@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''OhmyGoodness_Game.py''\\).read\\(\\)\\); print\\(''No syntax errors''\\)\")",
+      "Bash(.venv/Scripts/pip install:*)",
+      "WebSearch"
+    ]
+  }
+}
